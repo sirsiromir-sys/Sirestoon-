@@ -50,7 +50,51 @@ background:#080808;
 padding:25px;
 text-align:center;
 border-top:1px solid #c9a44c;
+} 
+/* اصلاح نمایش سایت در موبایل */
+* {
+  box-sizing: border-box;
 }
+
+html, body {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.container, section, .card {
+  max-width: 100%;
+}
+
+.card {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  body {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  header, nav, main, section, footer {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
 </style>
 </head>
 <body>
